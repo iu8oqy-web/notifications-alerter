@@ -1,0 +1,29 @@
+{
+  "appId": "it.backupmonitor.app",
+  "appName": "Backup Monitor",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "launchAutoHide": true,
+      "backgroundColor": "#080c14",
+      "showSpinner": false,
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP"
+    },
+    "StatusBar": {
+      "backgroundColor": "#080c14",
+      "style": "LIGHT",
+      "overlaysWebView": false
+    }
+  },
+  "android": {
+    "backgroundColor": "#080c14",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
